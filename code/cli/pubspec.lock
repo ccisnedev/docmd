@@ -21,10 +21,10 @@ packages:
     dependency: "direct main"
     description:
       name: archive
-      sha256: a96e8b390886ee8abb49b7bd3ac8df6f451c621619f52a26e815fdcf568959ff
+      sha256: "57670d6054bd89d25a1ad52c56ffb8e126e2bef28302e0d36c9a1368a7e74cce"
       url: "https://pub.dev"
     source: hosted
-    version: "4.0.9"
+    version: "4.8.0"
   args:
     dependency: transitive
     description:
@@ -221,10 +221,10 @@ packages:
     dependency: "direct main"
     description:
       name: modular_cli_sdk
-      sha256: cc25d2c34c0746ce6da8d38c0b3c960493bb4bcbb6bef63580f090057e8cd3ec
+      sha256: "68a959fcd734815d042b644c66cc7f05337a9c6414b29d07212e379ae0925741"
       url: "https://pub.dev"
     source: hosted
-    version: "0.11.0"
+    version: "0.12.0"
   node_preamble:
     dependency: transitive
     description:

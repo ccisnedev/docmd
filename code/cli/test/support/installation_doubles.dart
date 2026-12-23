@@ -74,11 +74,16 @@ class FakePlatformOps implements PlatformOps {
 
   final String? fakeEnvValue;
 
+  @override
+  bool get defersDeletion => false;
+
   final List<String> calls = [];
 
   @override
   Future<void> expandArchive(String archivePath, String destDir) async {
     calls.add('expandArchive($archivePath, $destDir)');
+    // The SDK extracts into a staging dir and verifies bin/<binary> exists.
+    File('$destDir/bin/$binaryName').createSync(recursive: true);
   }
 
   @override
